@@ -1,0 +1,185 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f172a;
+  color: #e2e8f0;
+  font-family: Arial;
+}
+
+
+.container {
+  width: 80%;
+  max-width: 1000px;
+  margin: auto;
+
+  display: grid;
+
+  grid-template-areas:
+    "n n "
+    "h h "
+    "ar ar"
+    "as as"
+    "f f";
+  grid-template-columns: 2fr 1fr;
+  gap: 30px;
+}
+
+header{
+  grid-area: h;
+  display: grid;
+  grid-template-columns: 1fr 1fr ;
+  align-items: center;
+  gap: 20px;
+  background: #111827;
+  padding: 30px;
+  border-radius: 20px;
+}
+article{
+  grid-area: ar;
+}
+article h2{
+  padding-left: 5px;
+  border-left: 3px solid grey;
+}
+.szoveg h2 {
+  color: #22c55e;
+  font-size: 30px;
+}
+aside{
+  grid-area: as;
+}
+aside h2{
+  padding-left: 5px;
+  border-left: 3px solid grey;
+}
+footer{
+  grid-area: f;
+  border-top: 1px solid grey;
+  padding: 10px;
+  text-align: center;
+}
+.kep img {
+  width: 100%;
+  border-radius: 20px;
+  border: 2px solid #22c55e;
+}
+nav{
+  text-align: center;
+  grid-area: n;
+}
+nav ul{
+  font-size: 20px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+nav ul li{
+  list-style: none;
+}
+nav li a{
+  color: #22c55e;
+  text-decoration: none;
+}
+nav a:hover{
+  color: #264de4;
+}
+.grid-projektek {
+  display: grid;
+  text-align: center;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+
+.project-box {
+  background: #111827;
+  padding: 40px;
+
+  text-decoration: none;
+  color: white;
+
+  border: 1px solid #22c55e;
+  border-radius: 15px;
+
+  transition: 0.3s;
+}
+
+.project-box:hover {
+  background: #22c55e;
+  color: black;
+}
+.ikon-html {
+  color: #e34c26;
+} /* HTML narancs */
+.ikon-css {
+  color: #264de4;
+} /* CSS kék */
+.ikon-js {
+  color: #f0db4f;
+} /* JS sárga */
+.ikon-python {
+  color: #3776ab;
+} /* Python kék*/
+.ikon-git {
+  color: #f1502f;
+} /* Git piros */
+.ikon-php {
+  color: #777bb4;
+} /* PHP lila */
+.ikon-java {
+  color: #007396;
+} /* Java kék */
+
+.technologiak-tarolo h3 {
+  font-size: 18px;
+  color: #475569;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.technologia-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 15px;
+  width: 100%;
+}
+
+.cim {
+  background-color: white;
+  border: 1px solid #cbd5e1;
+  color: #334155;
+  padding: 8px 16px;
+  border-radius: 50px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center; 
+  gap: 10px;
+  justify-items: center; 
+}
+
+.cim:hover {
+  transform: translateY(-2px);
+  border-color: #94a3b8;
+}
+
+
+@media (max-width: 800px) {
+
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .grid-projektek {
+    grid-template-columns: 1fr;
+  }
+
+}
+
